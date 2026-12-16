@@ -23,6 +23,10 @@ National Institute of Technology, Patna — 2022–2027
 **Tools:** LaTeX · Figma · Git
 
 ## 🚀 Projects
+**ResolveAI — Autonomous AI Product & Engineering Agent**
+An autonomous AI agent that gathers context conversationally, classifies requests with explanations, investigates bugs with tools and evidence, proposes test-validated fixes for human approval, manages versioned PRDs, and owns follow-ups until closure. [Code](https://github.com/ayushchain/resolveai)
+*Python · SQLite · NLP*
+
 **FineSurE — Fine-Grained Text Summarization Evaluation Model**
 Used LLMs to evaluate summary quality across faithfulness, completeness and conciseness, at sentence and summary level. Achieved **86.4% balanced accuracy** in sentence-level faithfulness evaluation, benchmarked across multiple LLMs against human judgments. My work spanned both core tasks — fact checking and keyfact alignment — and the full evaluation pipeline. I conducted 144 experiments across 6 models, with Fixed Faithfulness F1 reaching ~0.97. [Code](https://github.com/ayushchain/FineSurE)
 *Python · NLP · LLMs*
