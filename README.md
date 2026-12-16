@@ -4,7 +4,7 @@
 
 🎓 B.Tech + M.Tech (Dual Degree), Computer Science & Engineering (Data Science) — **NIT Patna**, Class of 2027
 💼 Software Development Intern @ **Trialshopy** (May–Jul 2025)
-🔬 Interested in Machine Learning, NLP and AI-text detection
+🔬 Interested in Machine Learning, NLP, AI-text detection and quantum computing
 🌱 Currently sharpening DSA and full-stack development
 
 ## 💼 Experience
@@ -65,5 +65,5 @@ Working on how OCR and vision-language model (VLM) readers change AI-text detect
 [![Email](https://img.shields.io/badge/Email-ayush08nitp@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayush08nitp@gmail.com)
 
 ## 📊 Currently
-- 🎓 My academic interests centre on **teaching and research in AI/ML** — NLP and the reliability of AI-text detection
+- 🎓 My interests span **teaching, research, and software engineering** — AI/ML, NLP, AI-text detection and quantum computing
 - 📚 Strengthening Data Structures & Algorithms and system design basics
