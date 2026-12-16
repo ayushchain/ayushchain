@@ -65,5 +65,5 @@ Working on how OCR and vision-language model (VLM) readers change AI-text detect
 [![Email](https://img.shields.io/badge/Email-ayush08nitp@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayush08nitp@gmail.com)
 
 ## 📊 Currently
-- 🎓 Focused on **teaching and AI/ML research** — NLP, AI-text detection, and building software that solves real problems
+- 🎓 My academic interests centre on **teaching and research in AI/ML** — NLP and the reliability of AI-text detection
 - 📚 Strengthening Data Structures & Algorithms and system design basics
