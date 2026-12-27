@@ -14,7 +14,7 @@
 
 ## 🎓 Education
 **B.Tech + M.Tech (Dual Degree), Computer Science & Engineering (Data Science)**
-National Institute of Technology, Patna — 2022–2027
+National Institute of Technology, Patna — 2022–2027 · CGPA: 7.16
 
 ## 🛠️ Tech Stack
 **Languages:** C · C++ · Java · Python · JavaScript
@@ -24,7 +24,7 @@ National Institute of Technology, Patna — 2022–2027
 
 ## 🚀 Projects
 **ResolveAI — Autonomous AI Product & Engineering Agent**
-An autonomous AI agent that gathers context conversationally, classifies requests with explanations, investigates bugs with tools and evidence, proposes test-validated fixes for human approval, manages versioned PRDs, and owns follow-ups until closure. [Code](https://github.com/ayushchain/resolveai)
+An autonomous AI agent that gathers context conversationally, classifies requests with explanations, investigates bugs with tools and evidence, proposes test-validated fixes for human approval, manages versioned PRDs, and owns follow-ups until closure (93.8% pass rate on a self-check suite). [Code](https://github.com/ayushchain/resolveai)
 *Python · SQLite · NLP*
 
 **FineSurE — Fine-Grained Text Summarization Evaluation Model**
@@ -44,6 +44,8 @@ An AI-based system that ranks candidate resumes against a job description with a
 *Python · FastAPI · React · NLP*
 
 
+
+**Indian Train Driver — 3D Train Driving Game**<br>Browser-based 3D train-driving game with realistic controls, signals and an Indian railway setting. [View on portfolio](https://ayushchain.github.io/#projects)<br>*Three.js · WebGL · JavaScript · HTML5 Canvas* 
 
 ## 📚 Research
 Working on how OCR and vision-language model (VLM) readers change AI-text detection across English, Hindi and Romanized Hindi.
