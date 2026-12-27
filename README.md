@@ -55,4 +55,4 @@ Python, C/C++, JavaScript, TypeScript, Java, React, Node.js, Express, FastAPI, M
 
 - Portfolio: https://ayushchain.github.io
 - LinkedIn: https://www.linkedin.com/in/ayushchain08/
-- Email: ayushrajchain@gmail.com
+- Email: ayush08nitp@gmail.com
