@@ -43,7 +43,7 @@ A system that analyses resumes against job descriptions and provides structured 
 
 ## Achievements
 
-- Qualified UGC-NET (Computer Science and Applications), June 2026, in the Ph.D.-admission category.
+- Qualified in the Ph.D.-admission category in UGC-NET (Computer Science and Applications), June 2026 cycle.
 - Qualified JEE Advanced 2022.
 - Cleared NTSE Stage-I (2018).
 
