@@ -7,7 +7,7 @@ My academic and professional interests span teaching, research, and software eng
 ## Education
 
 **B.Tech–M.Tech Dual Degree in Computer Science and Engineering (Data Science), NIT Patna (2022–2027)**  
-National Institute of Technology Patna, 2022-2027 - CGPA 7.16
+National Institute of Technology Patna, 2022-2027
 
 ## Experience
 
