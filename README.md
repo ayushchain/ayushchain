@@ -1,12 +1,12 @@
 # Ayush Raj
 
-Dual-degree (B.Tech + M.Tech) student in Computer Science and Engineering (Data Science) at the National Institute of Technology Patna, graduating in 2027. UGC-NET Qualified (June 2026).
+Student pursuing the B.Tech–M.Tech Dual Degree in Computer Science and Engineering (Data Science), NIT Patna (2022–2027), graduating in 2027. UGC-NET Qualified (June 2026).
 
 My academic and professional interests span teaching, research, and software engineering, with a focus on artificial intelligence, machine learning, natural language processing, and quantum computing.
 
 ## Education
 
-**B.Tech + M.Tech (Dual Degree), Computer Science and Engineering (Data Science)**  
+**B.Tech–M.Tech Dual Degree in Computer Science and Engineering (Data Science), NIT Patna (2022–2027)**  
 National Institute of Technology Patna, 2022-2027 - CGPA 7.16
 
 ## Experience
