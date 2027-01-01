@@ -28,7 +28,7 @@ A study of how OCR and vision-language model readers affect AI-text detection ac
 An LLM-based framework for sentence-level evaluation of summary faithfulness, completeness, and conciseness; 86.4% balanced accuracy in sentence-level faithfulness evaluation.
 
 **ResolveAI: Autonomous Product and Engineering Agent**  
-An autonomous agent that classifies internal product and engineering requests with explanations and routes them for resolution; 2,136 synthetic tickets tested, latest untouched set 179/180 = 99.4%, duplicate precision/recall 1.00, misses listed.
+An autonomous agent for messy Hinglish/English internal requests that classifies with explanations and routes them for resolution; 4,116 synthetic authored tickets, hardest untouched set 146/150 = 97.3%, misses listed.
 
 **SmartBazaar: Supermarket Automation System**  
 A supermarket automation system for billing, invoicing, inventory management, and sales reporting; reached 300+ users within three months.
