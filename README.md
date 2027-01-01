@@ -1,8 +1,8 @@
 # Ayush Raj
 
-**I build AI systems that can prove they work.** I am a B.Tech–M.Tech Dual Degree student in Computer Science and Engineering (Data Science) at NIT Patna, graduating in 2027. I work across NLP research, applied AI agents, and full-stack software engineering, turning ambitious ideas into systems that are evaluated rigorously, documented honestly, and used by real people.
+I am a B.Tech–M.Tech Dual Degree student in Computer Science and Engineering (Data Science) at the National Institute of Technology Patna. I will graduate in 2027. My academic interests include artificial intelligence, machine learning, natural language processing, and software engineering.
 
-My manuscript, *AI-Text Detection Across Scripts and Readers*, is under review in the ARR October 2026 cycle; FineSurE reached **86.4% balanced accuracy** in sentence-level faithfulness evaluation. ResolveAI classified **146 of 150** hardest held-out cases correctly (**97.3%**) after evaluation on 4,116 authored synthetic tickets, while SmartBazaar reached **more than 300 users within three months**. I previously worked as a Software Development Intern at Trialshopy, qualified in the **Ph.D. category of UGC-NET (Computer Science and Applications), June 2026**, and mentor and teach underprivileged children through Sankalp at NIT Patna. My interests span AI, machine learning, NLP, quantum computing, research, teaching, and software engineering.
+My research manuscript, *AI-Text Detection Across Scripts and Readers*, is under review in the ARR October 2026 cycle. I have also worked on projects including FineSurE, ResolveAI, SmartBazaar, and an AI Resume Analyzer. I previously worked as a Software Development Intern at Trialshopy. I qualified for Ph.D. admission in UGC-NET (Computer Science and Applications) in the June 2026 cycle. I also mentor and teach children through Sankalp, a National Service Scheme initiative at NIT Patna.
 
 ## Education
 
