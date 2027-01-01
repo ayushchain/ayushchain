@@ -1,17 +1,17 @@
 # Ayush Raj
 
-Student pursuing the B.Tech–M.Tech Dual Degree in Computer Science and Engineering (Data Science), NIT Patna (2022–2027), graduating in 2027. UGC-NET Qualified (June 2026).
+I am pursuing the B.Tech–M.Tech Dual Degree in Computer Science and Engineering (Data Science), NIT Patna (2022–2027), graduating in 2027. UGC-NET Qualified (June 2026).
 
 My academic and professional interests span teaching, research, and software engineering, with a focus on artificial intelligence, machine learning, natural language processing, and quantum computing.
 
 ## Education
 
 **B.Tech–M.Tech Dual Degree in Computer Science and Engineering (Data Science), NIT Patna (2022–2027)**  
-National Institute of Technology Patna, 2022-2027
+National Institute of Technology Patna, 2022–2027
 
 ## Experience
 
-**Software Development Intern, Trialshopy** (Remote, May-July 2025)
+**Software Development Intern, Trialshopy** (Remote, May–July 2025)
 
 - Developed responsive user-interface components and improved cross-device compatibility and website performance.
 - Contributed to backend services and RESTful APIs, and tested and debugged application features.
@@ -25,31 +25,33 @@ A study of how OCR and vision-language model readers affect AI-text detection ac
 ## Selected Projects
 
 **FineSurE: Fine-Grained Text Summarization Evaluation**  
-An LLM-based framework for sentence-level evaluation of summary faithfulness, completeness, and conciseness; 86.4% balanced accuracy in sentence-level faithfulness evaluation.
+A framework based on large language models (LLMs) for sentence-level evaluation of summary faithfulness, completeness, and conciseness; 86.4% balanced accuracy in sentence-level faithfulness evaluation.
 
 **ResolveAI: Autonomous Product and Engineering Agent**  
-An autonomous agent for messy Hinglish/English internal requests that classifies with explanations and routes them for resolution; 4,116 synthetic authored tickets, hardest untouched set 146/150 = 97.3%, misses listed.
+An autonomous agent that classifies informal code-mixed Hindi–English (Hinglish) internal requests, provides explanations for its classifications, and routes requests for resolution. It was evaluated on 4,116 authored synthetic tickets, including 146 of 150 correct classifications (97.3%) on the most difficult held-out set; errors are documented.
 
 **SmartBazaar: Supermarket Automation System**  
-A supermarket automation system for billing, invoicing, inventory management, and sales reporting; reached 300+ users within three months.
+A supermarket automation system for billing, invoicing, inventory management, and sales reporting; was used by more than 300 users within three months.
 
 **AI Resume Analyzer**  
-A system that analyses resumes against job descriptions and provides structured feedback.
+A system that analyzes resumes against job descriptions and provides structured feedback.
 
 ## Teaching and Service
 
-- **Mentor, Sankalp (National Service Scheme), NIT Patna** (January 2023-present): mentoring and teaching underprivileged children.
-- **Volunteer, National Service Scheme, NIT Patna** (December 2022-present): participation in social-service activities.
+- **Mentor, Sankalp (National Service Scheme), NIT Patna** (January 2023–present): mentoring and teaching underprivileged children.
+- **Volunteer, National Service Scheme, NIT Patna** (December 2022–present): participating in social-service activities.
+- **Think India, NIT Patna**: member (September 2023–present).
+- **PR & Sponsorship Team, NIT Patna**: team member (January 2023–present).
 
 ## Achievements
 
 - Qualified for Ph.D. admission in UGC-NET (Computer Science and Applications), June 2026 cycle
 - Qualified JEE Advanced 2022
-- Cleared NTSE Stage-I (2018)
+- Qualified in NTSE Stage-I (2018)
 
 ## Skills
 
-Python, C/C++, JavaScript, TypeScript, Java, React, Node.js, Express, FastAPI, MongoDB, MySQL, PyTorch, scikit-learn, Hugging Face Transformers, Git, Docker
+Python, C, C++, JavaScript, TypeScript, Java, React, Node.js, Express, FastAPI, MongoDB, MySQL, PyTorch, scikit-learn, Hugging Face Transformers, Git, Docker
 
 ## Links
 
